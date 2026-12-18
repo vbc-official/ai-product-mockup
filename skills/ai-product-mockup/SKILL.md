@@ -1,14 +1,7 @@
 ---
 name: ai-product-mockup
-description: "Create photorealistic 3D/studio product mockups for apparel, tech, cosmetics, and print. / Tạo phối cảnh mockup sản phẩm chân thực trên bao bì, áo thun, thiết bị và ấn phẩm."
-metadata:
-  title: "AI Product Mockup"
-  group: "Global Bilingual"
-  target_users: "Brand Designers, Sellers / Thiết kế thương hiệu, Chủ shop"
-  menu_categories:
-    - "Design"
-    - "E-commerce"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Product Mockup: Create photorealistic 3D/studio product mockups for apparel, tech, cosmetics, and print. / Tạo phối cảnh mockup sản phẩm chân thực trên bao bì, áo thun, thiết bị và ấn phẩm.
 ---
 
 # AI Product Mockup
