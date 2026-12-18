@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-product-mockup",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create photorealistic 3D/studio product mockups for apparel, tech, cosmetics, and print. Tạo phối cảnh mockup sản phẩm chân thực trên bao bì, áo thun, thiết bị và ấn phẩm. Target: Brand Designers, Sellers / Thiết kế thương hiệu, Chủ shop.",
+  "description": "Create photorealistic 3D/studio product mockups for apparel, tech, cosmetics, and print | Tạo phối cảnh mockup sản phẩm chân thực trên bao bì, áo thun, thiết bị và ấn phẩm",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "EN: Activate when a user has a flat logo, label, or artwork and wants to place it onto a realistic t-shirt, bottle, box, phone screen, or tote bag",
